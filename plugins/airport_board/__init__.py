@@ -26,7 +26,7 @@ class AirportBoardPlugin(PluginBase):
             lat = float(self.config.get("latitude") or 37.6213)
             lon = float(self.config.get("longitude") or -122.379)
             radius = float(self.config.get("radius_deg") or 1.0)
-            airport_name = str(self.config.get("airport_name") or "SFO")[:10]
+            airport_name = str(self.config.get("airport_name") or "SFO")
 
             response = requests.get(
                 API_URL,
@@ -59,8 +59,8 @@ class AirportBoardPlugin(PluginBase):
 
             # Pick the first state (OpenSky doesn't sort by distance)
             first = states[0]
-            callsign = str(first[1] or "").strip()[:10]
-            origin_country = str(first[2] or "")[:15]
+            callsign = str(first[1] or "").strip()
+            origin_country = str(first[2] or "")
             # Index 13 = geo_altitude in meters
             alt_m = first[13] if first[13] is not None else 0
             altitude_ft = round(float(alt_m) * 3.28084)
