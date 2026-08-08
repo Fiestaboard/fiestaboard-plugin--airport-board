@@ -124,8 +124,8 @@
     {
       "device_type": "note",
       "rows": [
-        "NEARBY AIRCRAFT",
-        "UAL123",
+        "{67}AIRPORT BOARD",
+        "UAL123 {66}ON TIME",
         "12 TRACKED"
       ]
     }
