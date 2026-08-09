@@ -32,7 +32,7 @@
       "radius_deg": {
         "type": "number",
         "title": "Search Radius (degrees)",
-        "description": "Search radius in degrees (\u22481\u00b0 = 111 km). Default 1.0.",
+        "description": "Search radius in degrees (≈1° = 111 km). Default 1.0.",
         "default": 1.0,
         "minimum": 0.1,
         "maximum": 5.0
@@ -46,7 +46,7 @@
       "refresh_seconds": {
         "type": "integer",
         "title": "Refresh Interval (seconds)",
-        "description": "How often to poll. Anonymous tier: keep \u2265300s to stay under 400 req/day.",
+        "description": "How often to poll. Anonymous tier: keep ≥300s to stay under 400 req/day.",
         "default": 300,
         "minimum": 120
       }
@@ -106,6 +106,28 @@
       "alt": "Airport Board displayed on a Vestaboard",
       "caption": "Example board output using the default template",
       "primary": true
+    }
+  ],
+  "teaser": "UAL123 OVERHEAD",
+  "previews": [
+    {
+      "device_type": "flagship",
+      "rows": [
+        "    Airport Board",
+        "         SFO",
+        "Nearby: 12 aircraft",
+        "Nearest: UAL123",
+        "Alt: 8500 ft",
+        "United States"
+      ]
+    },
+    {
+      "device_type": "note",
+      "rows": [
+        "{67}AIRPORT BOARD",
+        "UAL123 {66}ON TIME",
+        "12 TRACKED"
+      ]
     }
   ],
   "api_docs": "https://opensky-network.org/apidoc/rest.html",
